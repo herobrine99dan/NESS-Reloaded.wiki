@@ -24,7 +24,7 @@ It is also possible to use [jitpack](https://jitpack.io/), but we do not endorse
 
 ### Entry Point
 
-`NESSApi` is the entry point to the API. An instance be obtained like so:
+`NESSApi` is the entry point to the API. An instance can be obtained like so:
 
 ```java
 NESSApi nessApi = Bukkit.getServicesManager().load(NESSApi.class);
@@ -32,7 +32,7 @@ NESSApi nessApi = Bukkit.getServicesManager().load(NESSApi.class);
 
 You may need to depend or soft-depend on NESS inside your plugin.yml to ensure your plugin loads after the NESSApi has been added to the services manager.
 
-Now that you have an instance of NESSApi, the javadocs are pretty self-explanatory and explain most things.
+Now that you have an instance of NESSApi, the javadocs are pretty self-explanatory and explain most things. However, some basic use cases are explained here.
 
 ### Infraction triggers
 
