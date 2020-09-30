@@ -32,9 +32,7 @@ NESSApi nessApi = Bukkit.getServicesManager().load(NESSApi.class);
 
 You may need to depend or soft-depend on NESS inside your plugin.yml to ensure your plugin loads after the NESSApi has been added to the services manager.
 
-### Usage
-
-The javadocs explain most usage, but an example may be found [here](https://github.com/herobrine99dan/NESS-Reloaded/blob/master/src/test/java/com/github/ness/api/example/NESSExample.java).
+Now that you have an instance of NESSApi, the javadocs are pretty self-explanatory and explain most things.
 
 ### Infraction triggers
 
@@ -46,8 +44,12 @@ By default your trigger is synchronised to the main thread before being invoked,
 
 PlayerFlagEvent - called when a player is flagged for a specific check, and may be cancelled. This event may run asynchronously, so ensure any listeners are thread safe.
 
+### Example
+
+An example may be found [here](https://github.com/herobrine99dan/NESS-Reloaded/blob/master/src/test/java/com/github/ness/api/example/NESSExample.java).
+
 ### A Note on Internals, and Past API Usage
 
 Only classes inside `com.github.ness.api` are valid API. Anything outside of that is internal implementation and can be changed at any time without notice.
 
-It used to be recommended, improperly, that API users should call. `new NESSApiImpl(NESSAnticheat.getInstance())`. This is wrong, and was never the intended access point of the API.
+It used to be recommended, improperly, that API users should call `new NESSApiImpl(NESSAnticheat.getInstance())`. This is wrong, and was never the intended access point of the API.
