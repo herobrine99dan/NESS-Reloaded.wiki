@@ -14,7 +14,7 @@ In your project's pom.xml, add a dependency:
 
 ## Building from source
 
-At first the dependency will not resolve because it has not bee installed locally. The following command should be sufficient:
+At first the dependency will not resolve because it has not been installed locally. The following command should be sufficient:
 
 `git clone https://github.com/herobrine99dan/NESS-Reloaded.git && cd NESS-Reloaded && mvn clean install`
 
